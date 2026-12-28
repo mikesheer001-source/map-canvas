@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+
+# Cloudflare Wrangler local state/config (backend/.gitignore covers backend/)
+.wrangler/
+wrangler.jsonc
+
+# Python caches (leverage-matrix / backend helper scripts)
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor files
+.idea/
+.vscode/
+*.swp
+*~
